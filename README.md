@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/logo/heimdall-lockup-on-dark-bg.svg" alt="Heimdall" height="56"></p>
  
 <h3 align="center">A dual-gateway firewall for language-model applications</h3>  
-  
+   
 <p align="center">   
 Screens every prompt before a model reads it and every answer before a person does,<br> 
 and streams each layer's decision to the browser as it happens.
